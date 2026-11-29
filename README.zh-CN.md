@@ -256,6 +256,8 @@ exec claude "$@"
 | `row_label` | `title` | 行显示什么：`title` 会话标题、`tab` tab 名、`both` 两者都显示（原 `show_tab = true`） |
 | `variant` | `auto` | logo 来源：`font` 图标字体 / `text` 普通 Unicode / `none`。`auto` 认插件自己装的字体 |
 
+标题只是应用名（如 `Antigravity`、`Claude Code`）或没有内容时，行显示 Herdr 的 agent 名；agent 没有名字时仍显示应用名。
+
 ### 外观
 
 | 项 | 默认 | 作用 |
