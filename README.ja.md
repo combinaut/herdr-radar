@@ -277,6 +277,8 @@ bool/enum を変更（テキストは編集開始）、`Space`/`+` と `-` で�
 | `row_label` | `title` | 行の名前：`title` セッションのタイトル、`tab` タブ名、`both` 両方（旧 `show_tab = true`） |
 | `variant` | `auto` | ロゴをアイコンフォント（`font`）、通常の Unicode（`text`）、なし（`none`）。`auto` はプラグインが入れたフォントを認識 |
 
+タイトルがアプリ名だけ（`Antigravity` や `Claude Code` など）か中身がない場合、行には Herdr のエージェント名が表示されます。名前のないエージェントはアプリ名のままです。
+
 ### 外観
 
 | 項目 | 既定値 | 内容 |

@@ -357,6 +357,10 @@ when you name tabs after their sessions, so the name is not written twice. A
 tab-only row keeps its title when the tab was never named (Herdr labels such a
 tab with its number).
 
+When a title is only the app's name (such as `Antigravity` or `Claude Code`) or
+says nothing, the row shows the Herdr agent name; an agent without one keeps
+the app's name.
+
 Set `reorder_workspaces = true` to make Herdr's actual workspace order follow Radar's
 most-active-first order, so the Spaces list reads in the same order as the Agents panel and
 the indexed jump lands on the row you are looking at. Worktree families stay together;
